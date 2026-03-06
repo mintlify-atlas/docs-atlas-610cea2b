@@ -1,0 +1,146 @@
+{
+  "projectType": "framework",
+  "projectName": "Dedalus",
+  "projectDescription": "A flexible framework for solving PDEs with modern spectral methods.",
+  "theme": "aspen",
+  "primaryColor": "#0B7285",
+  "lightColor": "#3BC9DB",
+  "darkColor": "#0C5A6B",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/coordinate-systems",
+              "concepts/bases",
+              "concepts/operators",
+              "concepts/problem-types",
+              "concepts/boundary-conditions",
+              "concepts/parallelization"
+            ]
+          },
+          {
+            "group": "Tutorials",
+            "pages": [
+              "tutorials/first-simulation",
+              "tutorials/cartesian-domains",
+              "tutorials/curvilinear-domains",
+              "tutorials/time-integration",
+              "tutorials/analysis-output"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guide/formulating-problems",
+              "guide/tau-method",
+              "guide/gauge-conditions",
+              "guide/configuration",
+              "guide/performance-tips",
+              "guide/troubleshooting"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/cartesian",
+              "examples/curvilinear",
+              "examples/eigenvalue-problems"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/coordinates",
+              "api/basis",
+              "api/field",
+              "api/operators",
+              "api/problems",
+              "api/solvers",
+              "api/timesteppers"
+            ]
+          },
+          {
+            "group": "Bases",
+            "pages": [
+              "api/bases/cartesian",
+              "api/bases/disk-annulus",
+              "api/bases/sphere-shell-ball"
+            ]
+          },
+          {
+            "group": "Tools",
+            "pages": [
+              "api/tools/domain",
+              "api/tools/distributor",
+              "api/tools/evaluator",
+              "api/tools/flow-tools"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Symbolic vectorial equation specification with Python syntax",
+    "Modern spectral methods for PDE discretization",
+    "Support for Cartesian, disk, annulus, sphere, shell, and ball geometries",
+    "Initial value problems (IVP), eigenvalue problems (EVP), and boundary value problems (LBVP/NLBVP)",
+    "Automatic MPI parallelization for efficient large-scale simulations",
+    "Sparse and spectrally accurate discretizations",
+    "Tau method for enforcing boundary conditions",
+    "Integration with NumPy, SciPy, and HDF5 for data analysis"
+  ],
+  "publicApiSurface": [
+    "Coordinate",
+    "CartesianCoordinates",
+    "PolarCoordinates",
+    "SphericalCoordinates",
+    "S2Coordinates",
+    "RealFourier",
+    "ComplexFourier",
+    "Chebyshev",
+    "Legendre",
+    "Ultraspherical",
+    "DiskBasis",
+    "AnnulusBasis",
+    "SphereBasis",
+    "BallBasis",
+    "ShellBasis",
+    "Field",
+    "Distributor",
+    "InitialValueProblem",
+    "EigenvalueProblem",
+    "LinearBoundaryValueProblem",
+    "NonlinearBoundaryValueProblem",
+    "grad",
+    "div",
+    "curl",
+    "lap",
+    "SBDF1",
+    "SBDF2",
+    "SBDF3",
+    "SBDF4",
+    "RK111",
+    "RK222",
+    "RK443",
+    "CFL",
+    "GlobalFlowProperty"
+  ]
+}
